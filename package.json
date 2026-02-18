@@ -1,0 +1,7 @@
+{
+  "name": "almazan",
+  "version": "1.0.0",
+  "bin": {
+    "almazan": "index.js"
+  }
+}
